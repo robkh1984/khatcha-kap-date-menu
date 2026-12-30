@@ -1,2 +1,2 @@
 # khatcha-kap-date-menu
-The Khatcha-Kap Date Menu Claude v2.0
+The Khatcha-Kap Date Menu. Master copy. See GEMINI.md before editing.
